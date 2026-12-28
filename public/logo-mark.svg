@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="صرافی سلطانی">
+  <rect width="64" height="64" rx="17" fill="#FCFBF8"/>
+  <rect x="0.75" y="0.75" width="62.5" height="62.5" rx="16.25" fill="none" stroke="#E7E3DA" stroke-width="1.5"/>
+  <path d="M40.5 23.2c0-4.1-3.7-6.9-8.2-6.9-4.6 0-8.2 2.8-8.2 6.9 0 4.2 3.7 5.9 8.2 7 4.6 1.1 8.2 2.9 8.2 7.1 0 4.2-3.7 7-8.2 7-4.6 0-8.2-2.8-8.2-7" fill="none" stroke="#1B1F2A" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
